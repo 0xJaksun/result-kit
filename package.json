@@ -1,0 +1,8 @@
+{
+  "name": "result-kit",
+  "version": "0.0.0",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
